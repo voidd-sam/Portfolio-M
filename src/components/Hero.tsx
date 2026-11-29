@@ -84,7 +84,7 @@ const Hero = () => {
                 </span>
               ))}
             </span>{" "}
-            also exploring Arch Linux & rust recently for sheer joy.
+            also exploring Arch Linux & Rust recently for sheer joy.
           </p>
 
           <div className="flex flex-wrap gap-3 sm:gap-4 pt-2">
