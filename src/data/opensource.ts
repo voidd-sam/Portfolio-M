@@ -20,8 +20,8 @@ export type OpenSourceProject = {
 
 export const openSourceProjects: OpenSourceProject[] = [
   {
-    name: "GM Hyprland",
-    slug: "gmhyprland",
+    name: "lace hyprland",
+    slug: "lacehyprland",
     logoLight: "/images/opensource/hyprland.png",
     logoDark: "/images/opensource/hyprland.png",
     link: "https://github.com/voidd-sam/lace-hyprland",
