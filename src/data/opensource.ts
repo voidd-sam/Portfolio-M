@@ -22,8 +22,8 @@ export const openSourceProjects: OpenSourceProject[] = [
   {
     name: "lace hyprland",
     slug: "lacehyprland",
-    logoLight: "/images/opensource/hyprland-light.png",
-    logoDark: "/images/opensource/hyprland-dark.png",
+    logoLight: "/images/opensource/hyprland-light.svg",
+    logoDark: "/images/opensource/hyprland-dark.svg",
     link: "https://github.com/voidd-sam/lace-hyprland",
     description: "A full hyprland setup",
     prs: [
