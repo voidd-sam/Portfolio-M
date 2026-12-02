@@ -44,7 +44,7 @@ export const projects: Project[] = [
   },
   {
     name: "Llm Gateway",
-    imgSrc: "/projects/llm-gateway.png",
+    imgSrc: "/projects/llm-gateway-banner.svg",
     description:
       "API gateway middleware that routes requests by complexity, serves duplicates from a semantic cache, and redacts PII before transmission.",
     about:
