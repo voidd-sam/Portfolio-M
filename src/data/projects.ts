@@ -96,7 +96,7 @@ export const projects: Project[] = [
   },
   {
     name: "Ly-ric",
-    imgSrc: "/projects/lyric-banner.svg",
+    imgSrc: "/projects/lyric-banner.png",
     description: "A simple terminal (TUI) music player ",
     about:
       "A terminal-based YouTube Music player with synced lyrics, radio-style autoplay and vim-style controls. Built with Python, mpv and YouTube Music's recommendation engine.",
