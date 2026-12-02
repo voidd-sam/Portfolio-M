@@ -70,7 +70,7 @@ export const projects: Project[] = [
   },
   {
     name: "Anomaly Engine",
-    imgSrc: "/projects/anomaly-engine.png",
+    imgSrc: "/projects/anomaly-engine.svg",
     description:
       "An event driven streaming pipeline that scores live user behavior in milliseconds and dispatches an automated language model to investigate flagged anomalies.",
     about:
