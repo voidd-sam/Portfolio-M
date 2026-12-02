@@ -17,7 +17,7 @@ export interface Project {
 export const projects: Project[] = [
   {
     name: "SHP",
-    imgSrc: "/projects/Self-healing-pipeline.png",
+    imgSrc: "/projects/shp-banner.svg",
     pinned: true,
     description:
       "A self dbt pipeline which heals on its own after breaking/anomaly in entire dbt pipeline anywhere or in databse using a llm which inspect and correct anomaly then opens a Pull Request for review.",
@@ -70,7 +70,7 @@ export const projects: Project[] = [
   },
   {
     name: "Anomaly Engine",
-    imgSrc: "/projects/anomaly-engine.svg",
+    imgSrc: "/projects/anomaly-banner.svg",
     description:
       "An event driven streaming pipeline that scores live user behavior in milliseconds and dispatches an automated language model to investigate flagged anomalies.",
     about:
