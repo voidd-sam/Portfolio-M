@@ -114,7 +114,7 @@ export const projects: Project[] = [
   },
   {
     name: "lace-hyprland",
-    imgSrc: "/projects/lace-hyprland-banner.svg",
+    imgSrc: "/projects/lace-hyprland-banner.png",
     description:
       "A complete hyprland desktop configuration featuring a unified color palette, glassmorphism effects, and pre-configured core utilities.",
     about: "A hyprland setup for arch linux with all essentail config ",
