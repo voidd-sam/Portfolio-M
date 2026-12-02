@@ -136,7 +136,7 @@ export const projects: Project[] = [
   },
   {
     name: "wtree",
-    imgSrc: "/projects/wtree-banner.svg",
+    imgSrc: "/projects/wtree-banner.png",
     description:
       "A tree file stucture for linux written in rust for termianl with zero dependency tiny size (around 320kb) and yes it looks cool on terminal",
     about:
