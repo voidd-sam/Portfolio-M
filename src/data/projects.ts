@@ -17,7 +17,7 @@ export interface Project {
 export const projects: Project[] = [
   {
     name: "SHP",
-    imgSrc: "/projects/shp-banner.svg",
+    imgSrc: "/projects/shp-banner.png",
     pinned: true,
     description:
       "A self dbt pipeline which heals on its own after breaking/anomaly in entire dbt pipeline anywhere or in databse using a llm which inspect and correct anomaly then opens a Pull Request for review.",
